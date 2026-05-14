@@ -30,9 +30,11 @@
   "dependencies": {
     "@aws-sdk/client-dynamodb": "^3.1047.0",
     "@aws-sdk/lib-dynamodb": "^3.1047.0",
+    "@google/generative-ai": "^0.24.1",
     "bcryptjs": "^3.0.3",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "groq-sdk": "^1.2.0",
     "jsonwebtoken": "^9.0.3",
     "uuid": "^14.0.0"
   }

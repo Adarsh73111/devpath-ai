@@ -1,6 +1,7 @@
 import express, { Application, Request, Response } from "express";
 import dotenv from "dotenv";
 import authRoutes from "./routes/auth";
+import learnRoutes from "./routes/learn";
 
 dotenv.config();
 
@@ -11,6 +12,7 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
 app.use("/api/auth", authRoutes);
+app.use("/api/learn", learnRoutes);
 
 app.get("/health", (req: Request, res: Response) => {
   res.json({
@@ -32,6 +34,7 @@ app.listen(PORT, () => {
   console.log(`🚀 DevPath AI server running on port ${PORT}`);
   console.log(`📍 Health check: http://localhost:${PORT}/health`);
   console.log(`🌍 Environment: ${process.env.NODE_ENV}`);
+  console.log(`🧠 AI powered by: Google Gemini 1.5 Flash`);
 });
 
 export default app;
