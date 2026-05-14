@@ -1,16 +1,17 @@
 import express, { Application, Request, Response } from "express";
 import dotenv from "dotenv";
+import authRoutes from "./routes/auth";
 
 dotenv.config();
 
 const app: Application = express();
 const PORT: number = parseInt(process.env.PORT || "3000");
 
-// Middleware
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// Health check route
+app.use("/api/auth", authRoutes);
+
 app.get("/health", (req: Request, res: Response) => {
   res.json({
     success: true,
@@ -20,7 +21,6 @@ app.get("/health", (req: Request, res: Response) => {
   });
 });
 
-// 404 handler
 app.use((req: Request, res: Response) => {
   res.status(404).json({
     success: false,
