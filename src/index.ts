@@ -1,5 +1,6 @@
 import express, { Application, Request, Response } from "express";
 import dotenv from "dotenv";
+import cors from "cors";
 import authRoutes from "./routes/auth";
 import learnRoutes from "./routes/learn";
 
@@ -7,6 +8,12 @@ dotenv.config();
 
 const app: Application = express();
 const PORT: number = parseInt(process.env.PORT || "3000");
+
+app.use(cors({
+  origin: "*",
+  methods: ["GET", "POST", "PUT", "DELETE"],
+  allowedHeaders: ["Content-Type", "Authorization"]
+}));
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -34,7 +41,7 @@ app.listen(PORT, () => {
   console.log(`🚀 DevPath AI server running on port ${PORT}`);
   console.log(`📍 Health check: http://localhost:${PORT}/health`);
   console.log(`🌍 Environment: ${process.env.NODE_ENV}`);
-  console.log(`🧠 AI powered by: Google Gemini 1.5 Flash`);
+  console.log(`🧠 AI powered by: Groq Llama 3.3`);
 });
 
 export default app;
