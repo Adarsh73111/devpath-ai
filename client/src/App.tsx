@@ -4,9 +4,9 @@ import Learn from './pages/Learn'
 import Quiz from './pages/Quiz'
 import Progress from './pages/Progress'
 
-const PrivateRoute = ({ children }: { children: JSX.Element }) => {
+const PrivateRoute = ({ children }: { children: React.ReactNode }) => {
   const token = localStorage.getItem('token')
-  return token ? children : <Navigate to="/" replace />
+  return token ? <>{children}</> : <Navigate to="/" replace />
 }
 
 export default function App() {
