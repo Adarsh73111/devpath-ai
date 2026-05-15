@@ -144,3 +144,4 @@ vite.config.ts.timestamp-*
 awscliv2.zip
 aws/
 .env
+devpath-key.pem
