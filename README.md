@@ -16,7 +16,7 @@
 
 ---
 
-![DevPath AI Banner](./screenshots/banner.png)
+![DevPath AI Banner](https://github.com/Adarsh73111/devpath-ai/blob/main/screenshots/Screenshot%202026-05-16%20151712.png)
 
 </div>
 
