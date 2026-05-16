@@ -28,11 +28,11 @@
 
 | Login Page | Learn Page |
 |:---:|:---:|
-| ![Login](./screenshots/login.png) | ![Learn](./screenshots/learn.png) |
+| ![Login](https://github.com/Adarsh73111/devpath-ai/blob/main/screenshots/Screenshot%202026-05-16%20143539.png) | ![Learn](https://github.com/Adarsh73111/devpath-ai/blob/main/screenshots/Screenshot%202026-05-16%20143603.png) |
 
 | Quiz Mode | Progress Dashboard |
 |:---:|:---:|
-| ![Quiz](./screenshots/quiz.png) | ![Progress](./screenshots/progress.png) |
+| ![Quiz](https://github.com/Adarsh73111/devpath-ai/blob/main/screenshots/Screenshot%202026-05-16%20143903.png?raw=true) | ![Progress](https://github.com/Adarsh73111/devpath-ai/blob/main/screenshots/Screenshot%202026-05-16%20143928.png?raw=true) |
 
 ---
 
